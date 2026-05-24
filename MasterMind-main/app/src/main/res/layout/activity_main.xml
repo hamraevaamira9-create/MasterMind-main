@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6dc0f7"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <!-- LOGO -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="Logo"
+        android:src="@drawable/mastermindcerchio" />
+
+    <!-- PUNTEGGIO -->
+    <TextView
+        android:id="@+id/txtRisultato"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Punteggio: 0"
+        android:textColor="@color/black"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- Spazio flessibile superiore per spingere il contenuto in basso -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- CONTENITORE CENTRALE (Domande e Risposte perfettamente al centro) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- TESTO DOMANDA -->
+        <TextView
+            android:id="@+id/txtDomanda"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="25dp"
+            android:text="Caricamento domanda..."
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textAlignment="center"/>
+
+        <!-- GRUPPO RISPOSTE -->
+        <RadioGroup
+            android:id="@+id/gruppoRisposte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="25dp">
+
+            <RadioButton
+                android:id="@+id/D1R1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/stile_risposte"
+                android:button="@null"
+                android:padding="16dp"
+                android:text="Opzione 1"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/D1R2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/stile_risposte"
+                android:button="@null"
+                android:padding="16dp"
+                android:text="Opzione 2"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/D1R3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/stile_risposte"
+                android:button="@null"
+                android:padding="16dp"
+                android:text="Opzione 3"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:id="@+id/D1R4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/stile_risposte"
+                android:button="@null"
+                android:padding="16dp"
+                android:text="Opzione 4"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <!-- PULSANTI IN LINEA ORIZZONTALE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnAvanti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="20dp"
+                android:backgroundTint="#FFFFFF"
+                android:paddingLeft="35dp"
+                android:paddingRight="35dp"
+                android:text="AVANTI"
+                android:textColor="#000000"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnInvia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/yellow" <!-- MODIFICATO CON LA TUA RISORSA -->
+            android:paddingLeft="45dp"
+            android:paddingRight="45dp"
+            android:text="INVIA"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Spazio flessibile inferiore bilanciato -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
